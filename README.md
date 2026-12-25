@@ -207,7 +207,7 @@
     <img src="https://cdn.simpleicons.org/gnubash/4EAA25" width="48" height="48" alt="Bash">
   </a>
   <a href="https://go.dev/" target="_blank" title="Go">
-    <img src="https://cdn.simpleicons.org/Go/4EAA25" width="48" height="48" alt="Go">
+    <img src="https://cdn.simpleicons.org/Go" width="48" height="48" alt="Go">
   </a>
 </p>
 
